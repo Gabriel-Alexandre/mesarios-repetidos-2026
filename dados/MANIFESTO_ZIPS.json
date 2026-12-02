@@ -1,0 +1,98 @@
+{
+ "2022_1t_AC.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2022/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2022_1t_AC.zip",
+  "bytes": 310996888,
+  "sha256": "e07830a862faabb97c5aca75aeb5ab5e128e4cf0594428669d83d2afef8ce231",
+  "baixado_utc": "2026-12-02T12:29:05+00:00"
+ },
+ "2022_2t_AC.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2022/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2022_2t_AC.zip",
+  "bytes": 366838382,
+  "sha256": "48ca036c5ca56108c09e1b6b27602468afbc003374b6361bec5bcc0ebbfa9187",
+  "baixado_utc": "2026-12-02T12:30:55+00:00"
+ },
+ "2026_1t_AC.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_AC.zip",
+  "bytes": 393536972,
+  "sha256": "2c0ff442fa4275b1a6b9c7af3c5ceb883f86a7240063ee5f192e3391f025398e",
+  "baixado_utc": "2026-12-02T12:31:34+00:00"
+ },
+ "2026_2t_AC.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_AC.zip",
+  "bytes": 512147002,
+  "sha256": "7e58076367c9a0d8002b7918fe33183a2aee8aaf562d32555cf62ce10d188dc5",
+  "baixado_utc": "2026-12-02T12:32:25+00:00"
+ },
+ "2022_1t_AP.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2022/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2022_1t_AP.zip",
+  "bytes": 272963840,
+  "sha256": "beb489892549d02179420424c90764b35ab341052e37578e6b0804f2e0460955",
+  "baixado_utc": "2026-12-02T12:33:15+00:00"
+ },
+ "2022_2t_AP.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2022/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2022_2t_AP.zip",
+  "bytes": 317960943,
+  "sha256": "041b1022b61bf42ddd233b056c653f2071c7d97a1f3e194bb1e55a6c228c3f1b",
+  "baixado_utc": "2026-12-02T12:34:39+00:00"
+ },
+ "2026_1t_AP.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_AP.zip",
+  "bytes": 351213339,
+  "sha256": "70e4f589b6c34bcc9dc549d739bd56359ea346f88979c051c17da50eec74fbad",
+  "baixado_utc": "2026-12-02T12:35:08+00:00"
+ },
+ "2026_2t_AP.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_AP.zip",
+  "bytes": 438924137,
+  "sha256": "cb603592ebd181eb8600bed09a7d7b4b2aa90ff52595fe82116b4193fbeb0315",
+  "baixado_utc": "2026-12-02T12:35:47+00:00"
+ },
+ "2022_1t_RR.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2022/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2022_1t_RR.zip",
+  "bytes": 186424685,
+  "sha256": "caf6c5f14c484d5614eef523aacb6a5e1a166299fd4b51a2929d92931d770309",
+  "baixado_utc": "2026-12-02T12:36:17+00:00"
+ },
+ "2022_2t_RR.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2022/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2022_2t_RR.zip",
+  "bytes": 214806129,
+  "sha256": "4f1af28b429f3ced2fd4e88fb7cb7977ed8205f70d7aa5b2677d451d325c3844",
+  "baixado_utc": "2026-12-02T12:36:34+00:00"
+ },
+ "2026_1t_RR.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_RR.zip",
+  "bytes": 260658618,
+  "sha256": "d90997c25de1b53a8a21225be7533df4d4745c4cae9f219a9bc8565d6f6c514d",
+  "baixado_utc": "2026-12-02T12:36:52+00:00"
+ },
+ "2026_2t_RR.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_RR.zip",
+  "bytes": 325077964,
+  "sha256": "fdc8faa9bd14d30a419d8f642a37dc30f2dc1c3eedf808b63e92b4fdf06f5f43",
+  "baixado_utc": "2026-12-02T12:37:16+00:00"
+ },
+ "2022_1t_DF.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2022/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2022_1t_DF.zip",
+  "bytes": 1074259776,
+  "sha256": "c94300a93cc1863b8200d1bbdb27bda7fea6448d0699759e7f190ba053fa414c",
+  "baixado_utc": "2026-12-02T12:39:52+00:00"
+ },
+ "2022_2t_DF.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2022/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2022_2t_DF.zip",
+  "bytes": 1281847489,
+  "sha256": "f4115328a04675431567a7a877f791a96eb957e2d7256d91ebce646543de9830",
+  "baixado_utc": "2026-12-02T12:42:56+00:00"
+ },
+ "2026_1t_DF.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_1t_DF.zip",
+  "bytes": 1347108781,
+  "sha256": "d08a0102c401fed461d7a1f61baf5be55b6e2e7151529489be75fb1f62bc119c",
+  "baixado_utc": "2026-12-02T12:46:01+00:00"
+ },
+ "2026_2t_DF.zip": {
+  "url": "https://cdn.tse.jus.br/estatistica/sead/eleicoes/eleicoes2026/arqurnatot/bu_imgbu_logjez_rdv_vscmr_2026_2t_DF.zip",
+  "bytes": 1781729243,
+  "sha256": "72d9cd1871ab14676ce8cba670e54e9c8fddf346223c68b7b046a2f340f9cc33",
+  "baixado_utc": "2026-12-02T12:48:28+00:00"
+ }
+}

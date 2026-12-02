@@ -1,0 +1,20 @@
+04/10/2026 07:56:25	Operador indagado se ocorrerá registro de mesários
+04/10/2026 07:56:46	Operador confirmou o registro de mesários
+04/10/2026 07:56:46	Registrando mesários antes da votação
+04/10/2026 07:57:11	Operador confirmou o registro de mesários
+04/10/2026 07:57:43	Operador confirmou o registro de mesários
+04/10/2026 07:58:36	Operador confirmou o registro de mesários
+04/10/2026 07:59:12	Operador encerrou ciclo de registro de mesários
+04/10/2026 17:01:04	Título digitado para encerramento: [número tarjado]
+04/10/2026 17:01:06	Procedimento de encerramento confirmado
+04/10/2026 17:01:07	Operador indagado se ocorrerá registro de mesários
+04/10/2026 17:01:10	Operador confirmou o registro de mesários
+04/10/2026 17:01:10	Registrando mesários após a votação
+04/10/2026 17:01:20	Pedido de leitura da biometria do mesário [número tarjado]
+04/10/2026 17:01:26	Mesário [número tarjado] não é eleitor da seção
+04/10/2026 17:01:27	Mesário [número tarjado] registrado
+04/10/2026 17:01:30	Operador confirmou o registro de mesários
+04/10/2026 17:01:38	Mesário [número tarjado] já registrado
+04/10/2026 17:02:23	Operador confirmou o registro de mesários
+04/10/2026 17:02:49	Operador cancelou o registro de mesários
+04/10/2026 17:02:51	Operador encerrou ciclo de registro de mesários

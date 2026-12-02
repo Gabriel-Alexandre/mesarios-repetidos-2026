@@ -1,0 +1,8 @@
+{
+ "simulacoes": 400000,
+ "um_algarismo_trocado_que_passa_pct": 1.33,
+ "vizinhos_invertidos_que_passa_pct": 1.23,
+ "arvor_um_algarismo_pct": 1.35,
+ "arvor_vizinhos_pct": 1.12,
+ "observacao": "os títulos simulados são números ao acaso; a Arvor simulou erros sobre os títulos que estavam nos logs"
+}

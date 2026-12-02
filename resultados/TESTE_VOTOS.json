@@ -1,0 +1,46 @@
+{
+ "turno_1": {
+  "secoes_com_repeticao_no_arquivo_de_votos": 10713,
+  "secoes_com_repeticao_comparadas": 10054,
+  "locais_comparados": 4532,
+  "secoes_de_controle": 36553,
+  "lula_pct_validos_com_repeticao": 48.01,
+  "lula_pct_validos_controle_mesmo_local": 46.98,
+  "diferenca_lula_pp_media_ponderada": 0.072,
+  "diferenca_lula_pp_ic95": [
+   -0.027,
+   0.163
+  ],
+  "comparecimento_pct_com_repeticao": 79.17,
+  "comparecimento_pct_controle_mesmo_local": 78.89,
+  "diferenca_comparecimento_pp_media_ponderada": 0.141,
+  "diferenca_comparecimento_pp_ic95": [
+   0.057,
+   0.218
+  ],
+  "lula_pct_validos_brasil": 48.99,
+  "votos_presidente_nas_secoes_com_repeticao": 2791092
+ },
+ "turno_2": {
+  "secoes_com_repeticao_no_arquivo_de_votos": 6035,
+  "secoes_com_repeticao_comparadas": 5522,
+  "locais_comparados": 2511,
+  "secoes_de_controle": 19616,
+  "lula_pct_validos_com_repeticao": 52.27,
+  "lula_pct_validos_controle_mesmo_local": 51.7,
+  "diferenca_lula_pp_media_ponderada": 0.145,
+  "diferenca_lula_pp_ic95": [
+   0.026,
+   0.267
+  ],
+  "comparecimento_pct_com_repeticao": 81.1,
+  "comparecimento_pct_controle_mesmo_local": 81.16,
+  "diferenca_comparecimento_pp_media_ponderada": 0.031,
+  "diferenca_comparecimento_pp_ic95": [
+   -0.078,
+   0.134
+  ],
+  "lula_pct_validos_brasil": 51.79,
+  "votos_presidente_nas_secoes_com_repeticao": 1602448
+ }
+}

@@ -1,0 +1,178 @@
+[
+ {
+  "tipo": "estados_diferentes",
+  "turno": "1",
+  "km": 1441.6,
+  "secoes": [
+   "BA-RIBEIRA DO POMBAL-110-40",
+   "RJ-RIO DE JANEIRO-229-53"
+  ],
+  "logs_lidos": 2,
+  "codigos_em_comum": [
+   "c-bf293e71f6da"
+  ],
+  "habilitou_nas_2_pontas": false
+ },
+ {
+  "tipo": "estados_diferentes",
+  "turno": "2",
+  "km": 1333.8,
+  "secoes": [
+   "BA-BARROCAS-150-276",
+   "SP-PATROCINIO PAULISTA-46-385"
+  ],
+  "logs_lidos": 2,
+  "codigos_em_comum": [
+   "c-2d5990bfc33e"
+  ],
+  "habilitou_nas_2_pontas": false
+ },
+ {
+  "tipo": "estados_diferentes",
+  "turno": "2",
+  "km": 921.4,
+  "secoes": [
+   "BA-UIBAI-159-143",
+   "GO-ANAPOLIS-3-192"
+  ],
+  "logs_lidos": 2,
+  "codigos_em_comum": [
+   "c-a76a87fd19bc"
+  ],
+  "habilitou_nas_2_pontas": false
+ },
+ {
+  "tipo": "estados_diferentes",
+  "turno": "1",
+  "km": 905.4,
+  "secoes": [
+   "GO-GOIANESIA-74-60",
+   "MG-ATALEIA-270-10"
+  ],
+  "logs_lidos": 2,
+  "codigos_em_comum": [
+   "c-91642d25d1ca"
+  ],
+  "habilitou_nas_2_pontas": false
+ },
+ {
+  "tipo": "estados_diferentes",
+  "turno": "2",
+  "km": 748.6,
+  "secoes": [
+   "PR-QUATRO PONTES-121-52",
+   "SP-SAO PAULO-251-111"
+  ],
+  "logs_lidos": 2,
+  "codigos_em_comum": [
+   "c-3441472380af"
+  ],
+  "habilitou_nas_2_pontas": false
+ },
+ {
+  "tipo": "estados_diferentes",
+  "turno": "2",
+  "km": 645.9,
+  "secoes": [
+   "GO-CIDADE OCIDENTAL-42-118",
+   "TO-PALMAS-29-334"
+  ],
+  "logs_lidos": 2,
+  "codigos_em_comum": [
+   "c-e36b6454cea9"
+  ],
+  "habilitou_nas_2_pontas": false
+ },
+ {
+  "tipo": "habilitou_nas_2_pontas",
+  "turno": "1",
+  "km": 475.7,
+  "secoes": [
+   "SP-BIRIGUI-25-101",
+   "SP-MAUA-217-261"
+  ],
+  "logs_lidos": 2,
+  "codigos_em_comum": [
+   "c-eb4b73c76548"
+  ],
+  "habilitou_nas_2_pontas": true
+ },
+ {
+  "tipo": "estados_diferentes",
+  "turno": "1",
+  "km": 389.9,
+  "secoes": [
+   "RJ-PETROPOLIS-29-93",
+   "SP-MOGI MIRIM-75-201"
+  ],
+  "logs_lidos": 2,
+  "codigos_em_comum": [
+   "c-4cf87382066e"
+  ],
+  "habilitou_nas_2_pontas": false
+ },
+ {
+  "tipo": "habilitou_nas_2_pontas",
+  "turno": "1",
+  "km": 61.8,
+  "secoes": [
+   "TO-PALMAS-29-492",
+   "TO-PORTO NACIONAL-3-130"
+  ],
+  "logs_lidos": 2,
+  "codigos_em_comum": [
+   "c-27e9ba062ca0"
+  ],
+  "habilitou_nas_2_pontas": true
+ },
+ {
+  "tipo": "habilitou_nas_2_pontas",
+  "turno": "2",
+  "km": 38.1,
+  "secoes": [
+   "PR-CAMPO LARGO-9-170",
+   "PR-LAPA-10-294"
+  ],
+  "logs_lidos": 2,
+  "codigos_em_comum": [
+   "c-94ffac9a534a"
+  ],
+  "habilitou_nas_2_pontas": true
+ },
+ {
+  "tipo": "habilitou_nas_2_pontas",
+  "turno": "1",
+  "km": 27.7,
+  "secoes": [
+   "SP-ITANHAEM-189-123",
+   "SP-PERUIBE-295-207"
+  ],
+  "logs_lidos": 2,
+  "codigos_em_comum": [
+   "c-ba1b7bc6c581"
+  ],
+  "habilitou_nas_2_pontas": true
+ },
+ {
+  "tipo": "sao_paulo_zona_254",
+  "turno": "1",
+  "km": null,
+  "secoes": [
+   "SP-SAO PAULO-254-75",
+   "SP-SAO PAULO-254-95",
+   "SP-SAO PAULO-254-146",
+   "SP-SAO PAULO-254-154",
+   "SP-SAO PAULO-254-178",
+   "SP-SAO PAULO-254-187",
+   "SP-SAO PAULO-254-267",
+   "SP-SAO PAULO-254-307",
+   "SP-SAO PAULO-254-391",
+   "SP-SAO PAULO-254-456"
+  ],
+  "logs_lidos": 10,
+  "codigos_em_comum": [
+   "c-3c67ffde93bf"
+  ],
+  "habilitou_nas_2_pontas": false
+ }
+]

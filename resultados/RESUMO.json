@@ -1,0 +1,734 @@
+{
+ "brasil_pela_arvor": {
+  "turno_1": {
+   "numeros_registrados": 1982235,
+   "numeros_repetidos": 7092,
+   "pct_dos_numeros": 0.36,
+   "secoes_com_repeticao": 10713,
+   "logs": 497895,
+   "mesma_escola": 6727,
+   "pct_mesma_escola": 94.9,
+   "outra_escola_mesma_cidade": 342,
+   "outra_cidade_mesmo_estado": 20,
+   "outro_estado": 3,
+   "liberou_eleitor_em_mais_de_uma_secao": {
+    "Mesmo local cadastrado": 105,
+    "Locais distintos no município": 9,
+    "Municípios distintos na UF": 3
+   }
+  },
+  "turno_2": {
+   "numeros_registrados": 1983681,
+   "numeros_repetidos": 4774,
+   "pct_dos_numeros": 0.24,
+   "secoes_com_repeticao": 6035,
+   "logs": 497895,
+   "mesma_escola": 4441,
+   "pct_mesma_escola": 93.0,
+   "outra_escola_mesma_cidade": 313,
+   "outra_cidade_mesmo_estado": 16,
+   "outro_estado": 4,
+   "liberou_eleitor_em_mais_de_uma_secao": {
+    "Mesmo local cadastrado": 52,
+    "Locais distintos no município": 6,
+    "Municípios distintos na UF": 1
+   }
+  }
+ },
+ "identificadores_nos_2_turnos": 11585,
+ "historico_4_estados": {
+  "2022_1t": {
+   "secoes": 11880,
+   "numeros_registrados": 48238,
+   "numeros_repetidos": 331,
+   "repetidos_por_mil_secoes": 27.9,
+   "pct_dos_numeros": 0.686,
+   "repetidos_que_so_aparecem_no_fim_do_dia": 151,
+   "pct_no_fim_do_dia": 45.6,
+   "mesarios_por_secao": 4.09,
+   "titulos_recusados_no_registro_de_mesario": 10580,
+   "recusados_por_secao": 0.89,
+   "repetidos_em_municipios_diferentes": 0
+  },
+  "2022_2t": {
+   "secoes": 11880,
+   "numeros_registrados": 48077,
+   "numeros_repetidos": 116,
+   "repetidos_por_mil_secoes": 9.8,
+   "pct_dos_numeros": 0.241,
+   "repetidos_que_so_aparecem_no_fim_do_dia": 64,
+   "pct_no_fim_do_dia": 55.2,
+   "mesarios_por_secao": 4.06,
+   "titulos_recusados_no_registro_de_mesario": 8218,
+   "recusados_por_secao": 0.69,
+   "repetidos_em_municipios_diferentes": 0
+  },
+  "2026_1t": {
+   "secoes": 12672,
+   "numeros_registrados": 50922,
+   "numeros_repetidos": 311,
+   "repetidos_por_mil_secoes": 24.5,
+   "pct_dos_numeros": 0.611,
+   "repetidos_que_so_aparecem_no_fim_do_dia": 148,
+   "pct_no_fim_do_dia": 47.6,
+   "mesarios_por_secao": 4.04,
+   "titulos_recusados_no_registro_de_mesario": 15487,
+   "recusados_por_secao": 1.22,
+   "repetidos_em_municipios_diferentes": 0
+  },
+  "2026_2t": {
+   "secoes": 12672,
+   "numeros_registrados": 50666,
+   "numeros_repetidos": 169,
+   "repetidos_por_mil_secoes": 13.3,
+   "pct_dos_numeros": 0.334,
+   "repetidos_que_so_aparecem_no_fim_do_dia": 73,
+   "pct_no_fim_do_dia": 43.2,
+   "mesarios_por_secao": 4.01,
+   "titulos_recusados_no_registro_de_mesario": 12325,
+   "recusados_por_secao": 0.97,
+   "repetidos_em_municipios_diferentes": 0
+  }
+ },
+ "por_estado": {
+  "2022_1t_AC": {
+   "secoes_com_log": 2124,
+   "numeros_registrados": 9629,
+   "numeros_em_2_ou_mais_secoes": 63,
+   "pct_dos_numeros": 0.654,
+   "secoes_com_repeticao": 74,
+   "pct_das_secoes": 3.48,
+   "repetidos_na_mesma_zona": 63,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 2,
+   "mesarios_por_secao": {
+    "0": 5,
+    "1": 4,
+    "2": 18,
+    "3": 92,
+    "4": 726,
+    "5": 1223,
+    "6": 45,
+    "7": 6,
+    "8": 2,
+    "9": 1,
+    "10": 2
+   },
+   "mesarios_por_secao_media": 4.563,
+   "titulos_recusados_no_registro_de_mesario": 2205
+  },
+  "2022_1t_AP": {
+   "secoes_com_log": 1740,
+   "numeros_registrados": 6684,
+   "numeros_em_2_ou_mais_secoes": 40,
+   "pct_dos_numeros": 0.598,
+   "secoes_com_repeticao": 68,
+   "pct_das_secoes": 3.91,
+   "repetidos_na_mesma_zona": 40,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 28,
+   "mesarios_por_secao": {
+    "0": 6,
+    "1": 2,
+    "2": 24,
+    "3": 249,
+    "4": 1379,
+    "5": 70,
+    "6": 9,
+    "7": 1
+   },
+   "mesarios_por_secao_media": 3.864,
+   "titulos_recusados_no_registro_de_mesario": 1933
+  },
+  "2022_1t_DF": {
+   "secoes_com_log": 6748,
+   "numeros_registrados": 27066,
+   "numeros_em_2_ou_mais_secoes": 203,
+   "pct_dos_numeros": 0.75,
+   "secoes_com_repeticao": 363,
+   "pct_das_secoes": 5.38,
+   "repetidos_na_mesma_zona": 203,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 107,
+   "mesarios_por_secao": {
+    "2": 11,
+    "3": 189,
+    "4": 6145,
+    "5": 328,
+    "6": 65,
+    "7": 10
+   },
+   "mesarios_por_secao_media": 4.041,
+   "titulos_recusados_no_registro_de_mesario": 4885
+  },
+  "2022_1t_RR": {
+   "secoes_com_log": 1268,
+   "numeros_registrados": 4859,
+   "numeros_em_2_ou_mais_secoes": 25,
+   "pct_dos_numeros": 0.515,
+   "secoes_com_repeticao": 33,
+   "pct_das_secoes": 2.6,
+   "repetidos_na_mesma_zona": 25,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 14,
+   "mesarios_por_secao": {
+    "0": 23,
+    "2": 11,
+    "3": 142,
+    "4": 1034,
+    "5": 51,
+    "6": 5,
+    "7": 1,
+    "8": 1
+   },
+   "mesarios_por_secao_media": 3.852,
+   "titulos_recusados_no_registro_de_mesario": 1557
+  },
+  "2022_2t_AC": {
+   "secoes_com_log": 2124,
+   "numeros_registrados": 9415,
+   "numeros_em_2_ou_mais_secoes": 32,
+   "pct_dos_numeros": 0.34,
+   "secoes_com_repeticao": 35,
+   "pct_das_secoes": 1.65,
+   "repetidos_na_mesma_zona": 32,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 0,
+   "mesarios_por_secao": {
+    "0": 1,
+    "1": 5,
+    "2": 13,
+    "3": 124,
+    "4": 904,
+    "5": 1045,
+    "6": 26,
+    "7": 4,
+    "9": 1,
+    "10": 1
+   },
+   "mesarios_por_secao_media": 4.448,
+   "titulos_recusados_no_registro_de_mesario": 1826
+  },
+  "2022_2t_AP": {
+   "secoes_com_log": 1740,
+   "numeros_registrados": 6610,
+   "numeros_em_2_ou_mais_secoes": 28,
+   "pct_dos_numeros": 0.424,
+   "secoes_com_repeticao": 53,
+   "pct_das_secoes": 3.05,
+   "repetidos_na_mesma_zona": 28,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 20,
+   "mesarios_por_secao": {
+    "0": 2,
+    "1": 4,
+    "2": 27,
+    "3": 315,
+    "4": 1332,
+    "5": 56,
+    "6": 3,
+    "9": 1
+   },
+   "mesarios_por_secao_media": 3.815,
+   "titulos_recusados_no_registro_de_mesario": 1521
+  },
+  "2022_2t_DF": {
+   "secoes_com_log": 6748,
+   "numeros_registrados": 27262,
+   "numeros_em_2_ou_mais_secoes": 44,
+   "pct_dos_numeros": 0.161,
+   "secoes_com_repeticao": 70,
+   "pct_das_secoes": 1.04,
+   "repetidos_na_mesma_zona": 43,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 32,
+   "mesarios_por_secao": {
+    "0": 5,
+    "1": 1,
+    "2": 3,
+    "3": 136,
+    "4": 6229,
+    "5": 277,
+    "6": 86,
+    "7": 11
+   },
+   "mesarios_por_secao_media": 4.047,
+   "titulos_recusados_no_registro_de_mesario": 3828
+  },
+  "2022_2t_RR": {
+   "secoes_com_log": 1268,
+   "numeros_registrados": 4790,
+   "numeros_em_2_ou_mais_secoes": 12,
+   "pct_dos_numeros": 0.251,
+   "secoes_com_repeticao": 22,
+   "pct_das_secoes": 1.74,
+   "repetidos_na_mesma_zona": 12,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 12,
+   "mesarios_por_secao": {
+    "0": 22,
+    "1": 2,
+    "2": 15,
+    "3": 198,
+    "4": 983,
+    "5": 44,
+    "6": 4
+   },
+   "mesarios_por_secao_media": 3.787,
+   "titulos_recusados_no_registro_de_mesario": 1043
+  },
+  "2026_1t_AC": {
+   "secoes_com_log": 2270,
+   "numeros_registrados": 9023,
+   "numeros_em_2_ou_mais_secoes": 38,
+   "pct_dos_numeros": 0.421,
+   "secoes_com_repeticao": 51,
+   "pct_das_secoes": 2.25,
+   "repetidos_na_mesma_zona": 38,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 5,
+   "mesarios_por_secao": {
+    "0": 1,
+    "1": 1,
+    "2": 13,
+    "3": 158,
+    "4": 1956,
+    "5": 119,
+    "6": 16,
+    "7": 3,
+    "8": 3
+   },
+   "mesarios_por_secao_media": 3.992,
+   "titulos_recusados_no_registro_de_mesario": 3138
+  },
+  "2026_1t_AP": {
+   "secoes_com_log": 1914,
+   "numeros_registrados": 7258,
+   "numeros_em_2_ou_mais_secoes": 98,
+   "pct_dos_numeros": 1.35,
+   "secoes_com_repeticao": 150,
+   "pct_das_secoes": 7.84,
+   "repetidos_na_mesma_zona": 98,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 71,
+   "mesarios_por_secao": {
+    "0": 1,
+    "2": 21,
+    "3": 397,
+    "4": 1371,
+    "5": 113,
+    "6": 6,
+    "7": 3,
+    "8": 1,
+    "9": 1
+   },
+   "mesarios_por_secao_media": 3.843,
+   "titulos_recusados_no_registro_de_mesario": 2738
+  },
+  "2026_1t_DF": {
+   "secoes_com_log": 6969,
+   "numeros_registrados": 28589,
+   "numeros_em_2_ou_mais_secoes": 164,
+   "pct_dos_numeros": 0.574,
+   "secoes_com_repeticao": 295,
+   "pct_das_secoes": 4.23,
+   "repetidos_na_mesma_zona": 164,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 68,
+   "mesarios_por_secao": {
+    "1": 1,
+    "2": 7,
+    "3": 95,
+    "4": 6083,
+    "5": 578,
+    "6": 187,
+    "7": 17,
+    "8": 1
+   },
+   "mesarios_por_secao_media": 4.128,
+   "titulos_recusados_no_registro_de_mesario": 7714
+  },
+  "2026_1t_RR": {
+   "secoes_com_log": 1519,
+   "numeros_registrados": 6052,
+   "numeros_em_2_ou_mais_secoes": 11,
+   "pct_dos_numeros": 0.182,
+   "secoes_com_repeticao": 22,
+   "pct_das_secoes": 1.45,
+   "repetidos_na_mesma_zona": 11,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 4,
+   "mesarios_por_secao": {
+    "2": 3,
+    "3": 91,
+    "4": 1349,
+    "5": 68,
+    "6": 8
+   },
+   "mesarios_por_secao_media": 3.991,
+   "titulos_recusados_no_registro_de_mesario": 1897
+  },
+  "2026_2t_AC": {
+   "secoes_com_log": 2270,
+   "numeros_registrados": 8969,
+   "numeros_em_2_ou_mais_secoes": 27,
+   "pct_dos_numeros": 0.301,
+   "secoes_com_repeticao": 18,
+   "pct_das_secoes": 0.79,
+   "repetidos_na_mesma_zona": 27,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 0,
+   "mesarios_por_secao": {
+    "2": 5,
+    "3": 199,
+    "4": 1966,
+    "5": 82,
+    "6": 12,
+    "7": 5,
+    "8": 1
+   },
+   "mesarios_por_secao_media": 3.963,
+   "titulos_recusados_no_registro_de_mesario": 2542
+  },
+  "2026_2t_AP": {
+   "secoes_com_log": 1914,
+   "numeros_registrados": 7109,
+   "numeros_em_2_ou_mais_secoes": 48,
+   "pct_dos_numeros": 0.675,
+   "secoes_com_repeticao": 93,
+   "pct_das_secoes": 4.86,
+   "repetidos_na_mesma_zona": 48,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 36,
+   "mesarios_por_secao": {
+    "0": 1,
+    "1": 1,
+    "2": 33,
+    "3": 494,
+    "4": 1319,
+    "5": 64,
+    "6": 2
+   },
+   "mesarios_por_secao_media": 3.739,
+   "titulos_recusados_no_registro_de_mesario": 2181
+  },
+  "2026_2t_DF": {
+   "secoes_com_log": 6969,
+   "numeros_registrados": 28577,
+   "numeros_em_2_ou_mais_secoes": 86,
+   "pct_dos_numeros": 0.301,
+   "secoes_com_repeticao": 133,
+   "pct_das_secoes": 1.91,
+   "repetidos_na_mesma_zona": 86,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 33,
+   "mesarios_por_secao": {
+    "0": 1,
+    "2": 3,
+    "3": 71,
+    "4": 6210,
+    "5": 509,
+    "6": 161,
+    "7": 9,
+    "8": 5
+   },
+   "mesarios_por_secao_media": 4.114,
+   "titulos_recusados_no_registro_de_mesario": 6153
+  },
+  "2026_2t_RR": {
+   "secoes_com_log": 1519,
+   "numeros_registrados": 6011,
+   "numeros_em_2_ou_mais_secoes": 8,
+   "pct_dos_numeros": 0.133,
+   "secoes_com_repeticao": 14,
+   "pct_das_secoes": 0.92,
+   "repetidos_na_mesma_zona": 8,
+   "repetidos_em_municipios_diferentes": 0,
+   "repetidos_que_so_aparecem_no_fim_do_dia_em_uma_secao": 4,
+   "mesarios_por_secao": {
+    "0": 1,
+    "2": 4,
+    "3": 124,
+    "4": 1315,
+    "5": 71,
+    "6": 4
+   },
+   "mesarios_por_secao_media": 3.962,
+   "titulos_recusados_no_registro_de_mesario": 1449
+  }
+ },
+ "votos": {
+  "turno_1": {
+   "secoes_com_repeticao_no_arquivo_de_votos": 10713,
+   "secoes_com_repeticao_comparadas": 10054,
+   "locais_comparados": 4532,
+   "secoes_de_controle": 36553,
+   "lula_pct_validos_com_repeticao": 48.01,
+   "lula_pct_validos_controle_mesmo_local": 46.98,
+   "diferenca_lula_pp_media_ponderada": 0.072,
+   "diferenca_lula_pp_ic95": [
+    -0.027,
+    0.163
+   ],
+   "comparecimento_pct_com_repeticao": 79.17,
+   "comparecimento_pct_controle_mesmo_local": 78.89,
+   "diferenca_comparecimento_pp_media_ponderada": 0.141,
+   "diferenca_comparecimento_pp_ic95": [
+    0.057,
+    0.218
+   ],
+   "lula_pct_validos_brasil": 48.99,
+   "votos_presidente_nas_secoes_com_repeticao": 2791092
+  },
+  "turno_2": {
+   "secoes_com_repeticao_no_arquivo_de_votos": 6035,
+   "secoes_com_repeticao_comparadas": 5522,
+   "locais_comparados": 2511,
+   "secoes_de_controle": 19616,
+   "lula_pct_validos_com_repeticao": 52.27,
+   "lula_pct_validos_controle_mesmo_local": 51.7,
+   "diferenca_lula_pp_media_ponderada": 0.145,
+   "diferenca_lula_pp_ic95": [
+    0.026,
+    0.267
+   ],
+   "comparecimento_pct_com_repeticao": 81.1,
+   "comparecimento_pct_controle_mesmo_local": 81.16,
+   "diferenca_comparecimento_pp_media_ponderada": 0.031,
+   "diferenca_comparecimento_pp_ic95": [
+    -0.078,
+    0.134
+   ],
+   "lula_pct_validos_brasil": 51.79,
+   "votos_presidente_nas_secoes_com_repeticao": 1602448
+  }
+ },
+ "digitacao": {
+  "simulacoes": 400000,
+  "um_algarismo_trocado_que_passa_pct": 1.33,
+  "vizinhos_invertidos_que_passa_pct": 1.23,
+  "arvor_um_algarismo_pct": 1.35,
+  "arvor_vizinhos_pct": 1.12,
+  "observacao": "os títulos simulados são números ao acaso; a Arvor simulou erros sobre os títulos que estavam nos logs"
+ },
+ "teto": {
+  "diferenca_2t_pela_soma_dos_boletins": 4430099,
+  "lula_2t": 64255787,
+  "flavio_2t": 59825688,
+  "nota": "a soma dos boletins eletrônicos; as 70 seções sem boletim eletrônico somam 798 votos (rodada 6 do investigacao-hipoteses-segundo-turno-2026)",
+  "a_anular_todas_as_secoes_do_2t": {
+   "secoes": 6035,
+   "votos": 1602448,
+   "lula": 820082,
+   "flavio": 730243,
+   "diferenca_depois": 4340260,
+   "encolhe": 89839,
+   "pct_da_diferenca": 2.03
+  },
+  "b_todo_eleitor_liberado_por_numero_repetido_no_2t": {
+   "habilitacoes": 5460,
+   "fonte": "relatorio.md da Arvor, 'Os logs atribuem [...] 5.460 no segundo'",
+   "pct_da_diferenca": 0.123
+  },
+  "c_erros_de_digitacao": {
+   "turno_1": {
+    "titulos_recusados_no_registro_de_mesario": 722022,
+    "erros_estimados_que_passam_na_conta": 9902,
+    "erros_estimados_que_coincidem_com_outro_mesario": 110,
+    "numeros_repetidos_em_municipios_diferentes": 23,
+    "numeros_repetidos_no_mesmo_local": 6727,
+    "numeros_registrados_no_turno": 1982235
+   },
+   "turno_2": {
+    "titulos_recusados_no_registro_de_mesario": 536476,
+    "erros_estimados_que_passam_na_conta": 7358,
+    "erros_estimados_que_coincidem_com_outro_mesario": 82,
+    "numeros_repetidos_em_municipios_diferentes": 20,
+    "numeros_repetidos_no_mesmo_local": 4441,
+    "numeros_registrados_no_turno": 1983681
+   }
+  }
+ },
+ "casos": [
+  {
+   "tipo": "estados_diferentes",
+   "turno": "1",
+   "km": 1441.6,
+   "secoes": [
+    "BA-RIBEIRA DO POMBAL-110-40",
+    "RJ-RIO DE JANEIRO-229-53"
+   ],
+   "logs_lidos": 2,
+   "codigos_em_comum": [
+    "c-bf293e71f6da"
+   ],
+   "habilitou_nas_2_pontas": false
+  },
+  {
+   "tipo": "estados_diferentes",
+   "turno": "2",
+   "km": 1333.8,
+   "secoes": [
+    "BA-BARROCAS-150-276",
+    "SP-PATROCINIO PAULISTA-46-385"
+   ],
+   "logs_lidos": 2,
+   "codigos_em_comum": [
+    "c-2d5990bfc33e"
+   ],
+   "habilitou_nas_2_pontas": false
+  },
+  {
+   "tipo": "estados_diferentes",
+   "turno": "2",
+   "km": 921.4,
+   "secoes": [
+    "BA-UIBAI-159-143",
+    "GO-ANAPOLIS-3-192"
+   ],
+   "logs_lidos": 2,
+   "codigos_em_comum": [
+    "c-a76a87fd19bc"
+   ],
+   "habilitou_nas_2_pontas": false
+  },
+  {
+   "tipo": "estados_diferentes",
+   "turno": "1",
+   "km": 905.4,
+   "secoes": [
+    "GO-GOIANESIA-74-60",
+    "MG-ATALEIA-270-10"
+   ],
+   "logs_lidos": 2,
+   "codigos_em_comum": [
+    "c-91642d25d1ca"
+   ],
+   "habilitou_nas_2_pontas": false
+  },
+  {
+   "tipo": "estados_diferentes",
+   "turno": "2",
+   "km": 748.6,
+   "secoes": [
+    "PR-QUATRO PONTES-121-52",
+    "SP-SAO PAULO-251-111"
+   ],
+   "logs_lidos": 2,
+   "codigos_em_comum": [
+    "c-3441472380af"
+   ],
+   "habilitou_nas_2_pontas": false
+  },
+  {
+   "tipo": "estados_diferentes",
+   "turno": "2",
+   "km": 645.9,
+   "secoes": [
+    "GO-CIDADE OCIDENTAL-42-118",
+    "TO-PALMAS-29-334"
+   ],
+   "logs_lidos": 2,
+   "codigos_em_comum": [
+    "c-e36b6454cea9"
+   ],
+   "habilitou_nas_2_pontas": false
+  },
+  {
+   "tipo": "habilitou_nas_2_pontas",
+   "turno": "1",
+   "km": 475.7,
+   "secoes": [
+    "SP-BIRIGUI-25-101",
+    "SP-MAUA-217-261"
+   ],
+   "logs_lidos": 2,
+   "codigos_em_comum": [
+    "c-eb4b73c76548"
+   ],
+   "habilitou_nas_2_pontas": true
+  },
+  {
+   "tipo": "estados_diferentes",
+   "turno": "1",
+   "km": 389.9,
+   "secoes": [
+    "RJ-PETROPOLIS-29-93",
+    "SP-MOGI MIRIM-75-201"
+   ],
+   "logs_lidos": 2,
+   "codigos_em_comum": [
+    "c-4cf87382066e"
+   ],
+   "habilitou_nas_2_pontas": false
+  },
+  {
+   "tipo": "habilitou_nas_2_pontas",
+   "turno": "1",
+   "km": 61.8,
+   "secoes": [
+    "TO-PALMAS-29-492",
+    "TO-PORTO NACIONAL-3-130"
+   ],
+   "logs_lidos": 2,
+   "codigos_em_comum": [
+    "c-27e9ba062ca0"
+   ],
+   "habilitou_nas_2_pontas": true
+  },
+  {
+   "tipo": "habilitou_nas_2_pontas",
+   "turno": "2",
+   "km": 38.1,
+   "secoes": [
+    "PR-CAMPO LARGO-9-170",
+    "PR-LAPA-10-294"
+   ],
+   "logs_lidos": 2,
+   "codigos_em_comum": [
+    "c-94ffac9a534a"
+   ],
+   "habilitou_nas_2_pontas": true
+  },
+  {
+   "tipo": "habilitou_nas_2_pontas",
+   "turno": "1",
+   "km": 27.7,
+   "secoes": [
+    "SP-ITANHAEM-189-123",
+    "SP-PERUIBE-295-207"
+   ],
+   "logs_lidos": 2,
+   "codigos_em_comum": [
+    "c-ba1b7bc6c581"
+   ],
+   "habilitou_nas_2_pontas": true
+  },
+  {
+   "tipo": "sao_paulo_zona_254",
+   "turno": "1",
+   "km": null,
+   "secoes": [
+    "SP-SAO PAULO-254-75",
+    "SP-SAO PAULO-254-95",
+    "SP-SAO PAULO-254-146",
+    "SP-SAO PAULO-254-154",
+    "SP-SAO PAULO-254-178",
+    "SP-SAO PAULO-254-187",
+    "SP-SAO PAULO-254-267",
+    "SP-SAO PAULO-254-307",
+    "SP-SAO PAULO-254-391",
+    "SP-SAO PAULO-254-456"
+   ],
+   "logs_lidos": 10,
+   "codigos_em_comum": [
+    "c-3c67ffde93bf"
+   ],
+   "habilitou_nas_2_pontas": false
+  }
+ ],
+ "validacao": {
+  "passaram": 15,
+  "total": 15
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "diferenca_2t_pela_soma_dos_boletins": 4430099,
+ "lula_2t": 64255787,
+ "flavio_2t": 59825688,
+ "nota": "a soma dos boletins eletrônicos; as 70 seções sem boletim eletrônico somam 798 votos (rodada 6 do investigacao-hipoteses-segundo-turno-2026)",
+ "a_anular_todas_as_secoes_do_2t": {
+  "secoes": 6035,
+  "votos": 1602448,
+  "lula": 820082,
+  "flavio": 730243,
+  "diferenca_depois": 4340260,
+  "encolhe": 89839,
+  "pct_da_diferenca": 2.03
+ },
+ "b_todo_eleitor_liberado_por_numero_repetido_no_2t": {
+  "habilitacoes": 5460,
+  "fonte": "relatorio.md da Arvor, 'Os logs atribuem [...] 5.460 no segundo'",
+  "pct_da_diferenca": 0.123
+ },
+ "c_erros_de_digitacao": {
+  "turno_1": {
+   "titulos_recusados_no_registro_de_mesario": 722022,
+   "erros_estimados_que_passam_na_conta": 9902,
+   "erros_estimados_que_coincidem_com_outro_mesario": 110,
+   "numeros_repetidos_em_municipios_diferentes": 23,
+   "numeros_repetidos_no_mesmo_local": 6727,
+   "numeros_registrados_no_turno": 1982235
+  },
+  "turno_2": {
+   "titulos_recusados_no_registro_de_mesario": 536476,
+   "erros_estimados_que_passam_na_conta": 7358,
+   "erros_estimados_que_coincidem_com_outro_mesario": 82,
+   "numeros_repetidos_em_municipios_diferentes": 20,
+   "numeros_repetidos_no_mesmo_local": 4441,
+   "numeros_registrados_no_turno": 1983681
+  }
+ }
+}

@@ -1,0 +1,37 @@
+04/10/2026 07:37:48	Operador indagado se ocorrerá registro de mesários
+04/10/2026 07:38:12	Operador confirmou o registro de mesários
+04/10/2026 07:38:12	Registrando mesários antes da votação
+04/10/2026 07:38:43	Operador confirmou o registro de mesários
+04/10/2026 07:39:21	Operador confirmou o registro de mesários
+04/10/2026 07:39:48	Operador confirmou o registro de mesários
+04/10/2026 07:39:59	Pedido de leitura da biometria do mesário [número tarjado]
+04/10/2026 07:40:05	Mesário [número tarjado] não é eleitor da seção
+04/10/2026 07:40:05	Mesário [número tarjado] registrado
+04/10/2026 07:40:16	Operador cancelou o registro de mesários
+04/10/2026 07:40:21	Operador encerrou ciclo de registro de mesários
+04/10/2026 08:20:59	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 08:57:01	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 09:07:53	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 09:52:05	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 10:10:23	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 10:39:13	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 11:03:15	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 12:08:38	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 12:37:15	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 12:42:38	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 12:49:08	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 13:05:28	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 13:11:06	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 13:20:12	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 14:42:50	Biometria do mesário [número tarjado] encontrada nos arquivos coletados (75375)
+04/10/2026 14:42:50	Mesário [número tarjado] habilitou o eleitor
+04/10/2026 15:19:54	Biometria coletada não é do mesário [número tarjado] (75375)
+04/10/2026 17:01:21	Procedimento de encerramento confirmado
+04/10/2026 17:01:21	Operador indagado se ocorrerá registro de mesários
+04/10/2026 17:01:34	Operador confirmou o registro de mesários
+04/10/2026 17:01:34	Registrando mesários após a votação
+04/10/2026 17:02:05	Operador confirmou o registro de mesários
+04/10/2026 17:02:32	Operador confirmou o registro de mesários
+04/10/2026 17:03:03	Operador confirmou o registro de mesários
+04/10/2026 17:03:31	Operador cancelou o registro de mesários
+04/10/2026 17:03:36	Operador encerrou ciclo de registro de mesários

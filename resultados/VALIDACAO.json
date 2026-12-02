@@ -1,0 +1,81 @@
+{
+ "passaram": 15,
+ "total": 15,
+ "itens": [
+  {
+   "item": "AC 1º turno de 2026: números repetidos (nosso × Arvor)",
+   "passou": true,
+   "detalhe": "38 × 38"
+  },
+  {
+   "item": "AC 2º turno de 2026: números repetidos (nosso × Arvor)",
+   "passou": true,
+   "detalhe": "27 × 27"
+  },
+  {
+   "item": "AP 1º turno de 2026: números repetidos (nosso × Arvor)",
+   "passou": true,
+   "detalhe": "98 × 93"
+  },
+  {
+   "item": "AP 2º turno de 2026: números repetidos (nosso × Arvor)",
+   "passou": true,
+   "detalhe": "48 × 48"
+  },
+  {
+   "item": "RR 1º turno de 2026: números repetidos (nosso × Arvor)",
+   "passou": true,
+   "detalhe": "11 × 11"
+  },
+  {
+   "item": "RR 2º turno de 2026: números repetidos (nosso × Arvor)",
+   "passou": true,
+   "detalhe": "8 × 8"
+  },
+  {
+   "item": "DF 1º turno de 2026: números repetidos (nosso × Arvor)",
+   "passou": true,
+   "detalhe": "164 × 164"
+  },
+  {
+   "item": "DF 2º turno de 2026: números repetidos (nosso × Arvor)",
+   "passou": true,
+   "detalhe": "86 × 86"
+  },
+  {
+   "item": "1º turno: votos nas seções com repetição (boletim de cada seção × Arvor)",
+   "passou": true,
+   "detalhe": "2791092 × 2791092"
+  },
+  {
+   "item": "2º turno: votos nas seções com repetição (boletim de cada seção × Arvor)",
+   "passou": true,
+   "detalhe": "1602448 × 1602448"
+  },
+  {
+   "item": "erro de 1 algarismo que passa nos dígitos (nossa simulação × Arvor)",
+   "passou": true,
+   "detalhe": "1.33% × 1,35%"
+  },
+  {
+   "item": "pares entre estados com o número em comum nas 2 pontas (nosso × Arvor)",
+   "passou": true,
+   "detalhe": "7 × 7"
+  },
+  {
+   "item": "pares entre estados: liberou eleitor numa ponta só e em nenhuma (nosso × Arvor 4 e 3)",
+   "passou": true,
+   "detalhe": "4 e 3"
+  },
+  {
+   "item": "pares com eleitor liberado nas 2 pontas (nosso × Arvor)",
+   "passou": true,
+   "detalhe": "4 × 4"
+  },
+  {
+   "item": "São Paulo, zona 254: o mesmo número nas 10 seções, sem liberar eleitor",
+   "passou": true,
+   "detalhe": "10 seções, 1 número, 0 eleitores"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+04/10/2026 07:38:59	Operador indagado se ocorrerá registro de mesários
+04/10/2026 07:41:33	Operador confirmou o registro de mesários
+04/10/2026 07:41:33	Registrando mesários antes da votação
+04/10/2026 07:42:27	Pedido de leitura da biometria do mesário [número tarjado]
+04/10/2026 07:42:46	Mesário [número tarjado] é eleitor da seção
+04/10/2026 07:42:47	Mesário [número tarjado] registrado
+04/10/2026 07:43:07	Operador confirmou o registro de mesários
+04/10/2026 07:43:31	Operador confirmou o registro de mesários
+04/10/2026 07:43:51	Operador confirmou o registro de mesários
+04/10/2026 07:44:34	Operador cancelou o registro de mesários
+04/10/2026 07:44:40	Operador encerrou ciclo de registro de mesários
+04/10/2026 08:07:40	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 08:32:27	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 08:46:23	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 09:07:14	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 09:38:29	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 09:49:15	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 09:59:58	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 10:14:51	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 10:30:40	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 11:07:08	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 11:12:28	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 11:23:10	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 11:33:40	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 11:43:07	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 12:01:26	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 12:03:54	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 12:30:23	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 12:32:42	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 13:18:44	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 13:29:02	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 13:54:18	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 13:57:09	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 14:03:03	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 14:38:11	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 14:40:36	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 14:51:43	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 14:59:48	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 16:06:07	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 16:09:16	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 16:31:22	Biometria coletada não é do mesário [número tarjado] (278285)
+04/10/2026 17:02:11	Operador indagado se ocorrerá registro de mesários
+04/10/2026 17:02:26	Operador confirmou o registro de mesários
+04/10/2026 17:02:26	Registrando mesários durante a votação
+04/10/2026 17:02:38	Mesário [número tarjado] já registrado
+04/10/2026 17:03:37	Operador confirmou o registro de mesários
+04/10/2026 17:03:40	Operador confirmou o registro de mesários
+04/10/2026 17:03:54	Mesário [número tarjado] já registrado
+04/10/2026 17:05:06	Mesário [número tarjado] já registrado
+04/10/2026 17:06:50	Operador confirmou o registro de mesários
+04/10/2026 17:07:15	Operador encerrou ciclo de registro de mesários
+04/10/2026 17:07:42	Título digitado para encerramento: [número tarjado]
+04/10/2026 17:07:52	Procedimento de encerramento confirmado
+04/10/2026 17:07:52	Operador indagado se ocorrerá registro de mesários
+04/10/2026 17:07:58	Operador confirmou o registro de mesários
+04/10/2026 17:07:59	Registrando mesários após a votação
+04/10/2026 17:08:07	Pedido de leitura da biometria do mesário [número tarjado]
+04/10/2026 17:08:19	Mesário [número tarjado] é eleitor da seção
+04/10/2026 17:08:21	Mesário [número tarjado] registrado
+04/10/2026 17:08:24	Operador confirmou o registro de mesários
+04/10/2026 17:08:48	Operador confirmou o registro de mesários
+04/10/2026 17:09:09	Operador confirmou o registro de mesários
+04/10/2026 17:09:37	Operador cancelou o registro de mesários
+04/10/2026 17:09:43	Operador encerrou ciclo de registro de mesários

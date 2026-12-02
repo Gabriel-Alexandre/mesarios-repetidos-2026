@@ -1,0 +1,14 @@
+---
+description: Fundamentos do projeto dos números de mesário repetidos (série Investigação Aberta)
+alwaysApply: true
+---
+
+# Fundamentos
+
+1. **A suspeita primeiro, nas palavras de quem a espalha**, e o dado contra ela com a mesma força. O que o dado público não fecha é dito como aberto, com quem pode fechar.
+2. **As 2 visões** (resultado legítimo e fraude) para cada afirmação; o teste que separa as 2 é dito antes do resultado.
+3. **O mesmo método nos dois anos**: o histórico só vale com a régua igual (o mesmo evento do log, o mesmo dia, a mesma contagem).
+4. **O pior caso sempre**: quanto a diferença mudaria se tudo fosse fraude.
+5. **Privacidade**: o número de mesário vira código ou tarja; nome de mesário nunca.
+6. **Validação por outro caminho** antes de publicar, 100% passando, e a diferença que sobrar dita.
+7. **Linguagem**: sem travessão; ⛔ *"mentiu"*, ⛔ *"não houve fraude"* como conclusão geral, ⛔ julgar intenção.
