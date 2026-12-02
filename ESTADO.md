@@ -11,7 +11,7 @@ Rodada 1 feita e validada (15 de 15): os 11.585 números da Arvor conferidos nos
 | O quê | Para |
 |---|---|
 | 2022 nos outros estados (sobretudo SP, RJ e BA, onde estão os casos de longe) | o histórico do país inteiro |
-| a ata e o boletim de identificação do mesário dos 4 pares com eleitor liberado nas 2 pontas e da zona 254 de São Paulo | a causa de cada caso aberto (pedido pela Lei de Acesso, decisão do autor) |
+| a ata e o boletim de identificação do mesário dos 4 pares com eleitor liberado nas 2 pontas e da zona 254 de São Paulo | a causa de cada caso aberto |
 | a diferença de 5 números no Amapá no 1º turno (98 aqui, 93 na Arvor) | fechar a última contagem |
 
 ## Onde está cada coisa
