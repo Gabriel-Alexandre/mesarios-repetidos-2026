@@ -1,11 +1,14 @@
 """Gráficos 1920x1080 do projeto, no estilo da série Investigação Aberta (as cores e as fontes do
 investigacao-hipoteses-segundo-turno-2026), numerados depois do g38 da série.
 
-Uso: python ferramentas/graficos.py   ->  resultados/figuras/g39 a g44
+Uso: python ferramentas/graficos.py            ->  resultados/figuras/g39 a g44
+     python ferramentas/graficos.py --escuro   ->  resultados/figuras/escuro/ (a versão do vídeo 35: o fundo escuro do estilo
+                                                    documental da série, 02/dez/2026; os números são os mesmos)
 """
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 import matplotlib
@@ -18,9 +21,16 @@ OUT = RAIZ / "resultados" / "figuras"
 RES = RAIZ / "resultados"
 ARVOR = RAIZ / "dados" / "brutos" / "arvor" / "zip"
 LULA, FLAVIO, BASE, FUNDO, TEXTO, AMARELO, VERDE = "#C8553D", "#2D6A8A", "#6B6B6B", "#FFFFFF", "#1E1E1E", "#E0B400", "#3D7A4F"
+ESCURO = "--escuro" in sys.argv
+if ESCURO:
+    LULA, FLAVIO, BASE, FUNDO, TEXTO, AMARELO, VERDE = "#D9694F", "#5B9BC4", "#8E8A82", "#0E0E0E", "#F2EFE8", "#FFD84D", "#5FA37A"
+    OUT = OUT / "escuro"
 REPO = "github.com/Gabriel-Alexandre/mesarios-repetidos-2026"
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 22, "axes.edgecolor": "#BBBBBB", "axes.labelcolor": TEXTO,
-                     "xtick.color": TEXTO, "ytick.color": TEXTO, "axes.spines.top": False, "axes.spines.right": False})
+                     "xtick.color": TEXTO, "ytick.color": TEXTO, "axes.spines.top": False, "axes.spines.right": False,
+                     "text.color": TEXTO, "axes.facecolor": FUNDO})
+if ESCURO:
+    plt.rcParams.update({"axes.edgecolor": "#55524C"})
 UFS = ["AC", "AP", "RR", "DF"]
 
 
@@ -32,11 +42,16 @@ def d(x, c=1):
     return f"{x:.{c}f}".replace(".", ",")
 
 
+# no vídeo, o selo da série ocupa o canto de cima à esquerda (até 172 px de 1920): na versão escura o título começa depois dele
+X_TITULO = 0.115 if ESCURO else 0.05
+T_TITULO, T_SUB = (30, 18) if ESCURO else (34, 21)   # e um pouco menor, para caber até a borda direita
+
+
 def fig(titulo, subtitulo=None):
     f = plt.figure(figsize=(16, 9), dpi=120, facecolor=FUNDO)
-    f.text(0.05, 0.93, titulo, fontsize=34, weight="bold", color=TEXTO, va="top")
+    f.text(X_TITULO, 0.93, titulo, fontsize=T_TITULO, weight="bold", color=TEXTO, va="top")
     if subtitulo:
-        f.text(0.05, 0.855, subtitulo, fontsize=21, color=BASE, va="top")
+        f.text(X_TITULO, 0.855, subtitulo, fontsize=T_SUB, color=BASE, va="top")
     return f
 
 
